@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "572204866132",
+    "project_id": "carrieriq-a1a56",
+    "storage_bucket": "carrieriq-a1a56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:572204866132:android:ec1f98ce3686df7494abc1",
+        "android_client_info": {
+          "package_name": "com.example.careeriq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "572204866132-6a6n07rhabtj3c486jf5ekrs6gg0vc9n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.careeriq",
+            "certificate_hash": "80bab14f0f1f10e3672921c45eeec51b7be12e55"
+          }
+        },
+        {
+          "client_id": "572204866132-vvr2tge474ptq7bmeaub37ds7157kuf2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6ts0TU0pTYrfjqvx98rkgyFkbdeJT1mQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "572204866132-vvr2tge474ptq7bmeaub37ds7157kuf2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:572204866132:android:c862af0782706db494abc1",
+        "android_client_info": {
+          "package_name": "www.careeriq.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "572204866132-vvr2tge474ptq7bmeaub37ds7157kuf2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6ts0TU0pTYrfjqvx98rkgyFkbdeJT1mQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "572204866132-vvr2tge474ptq7bmeaub37ds7157kuf2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
